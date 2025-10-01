@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            height: 100vh;
+            width: 100vw;
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(10,1fr);
+            grid-template-rows: repeat(10,1fr);
+           
+            background-color: lightgray;
+            padding: 10px;
+        }
+        .chil {
+            border: 2px solid black;
+            background-color: teal;
+            /* height: 100px; */
+        }
+        #red{
+            background-color: red;
+             grid-column-start:1;
+             grid-column-end:11;
+        }
+        #hero{
+            grid-row: 2/6;
+            grid-column: 1/11;
+            background-color: yellow;
+        }
+        #footer{
+            background-color: green;
+            grid-column: 1/11;
+            grid-row: 10/11;
+
+        }
+        #inst{
+            background-color: orange;
+            grid-column: 5/8;
+            grid-row: 9/10;
+        }
+        #child01{
+            background-color: purple;
+            grid-column: 1/3;
+            grid-row: 6/9;
+        }
+        #child02{
+            background-color: pink;
+            grid-column: 3/5;
+            grid-row: 6/9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="chil" id="red"></div>
+        <div class="chil" id="hero"></div>
+        <div class="chil" id="child01"></div>
+        <div class="chil" id="child02"></div>
+        <div class="chil"></div>
+        <div class="chil"></div>
+        <div class="chil"></div>
+        <div class="chil"></div>
+        <div class="chil" id="inst"></div>
+        <div class="chil" id="footer"></div>
+    </div>
+</body>
+</html>
